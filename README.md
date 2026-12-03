@@ -1,9 +1,18 @@
+> [!IMPORTANT]
+> **This repository is a [*nanolized*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2)** (`ad8bc48d`).
+> **−62.4% source tokens** (`4,678 → 1,760`; **−74.4%** in-scope incl. assets `6,906 → 1,769`) · **4 / 8 capabilities kept** (`scope=core`) · **6 / 6 frozen behavior checks pass** · **3 / 3 installation checks pass**
+>
+> 👉 **Read [`README_NANO.md`](README_NANO.md)** for full nanolization metrics, verification evidence, differences from upstream, and known gaps, or view the **[interactive verification demo](https://nanolize.github.io/nanolize-project-page/results/nanoid/)**.
+> The original upstream README is preserved below.
+
+---
+
 # Nano ID
 
 <img src="https://ai.github.io/nanoid/logo.svg" align="right"
      alt="Nano ID logo by Anton Lovchikov" width="180" height="94">
 
-**English** | [日本語](./README.ja.md) | [Русский](./README.ru.md) | [简体中文](./README.zh-CN.md) | [Bahasa Indonesia](./README.id-ID.md) | [한국어](./README.ko.md) | [العربية](./README.ar.md)
+**English** | [日本語](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.ja.md) | [Русский](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.ru.md) | [简体中文](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.zh-CN.md) | [Bahasa Indonesia](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.id-ID.md) | [한국어](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.ko.md) | [العربية](https://github.com/ai/nanoid/blob/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/README.ar.md)
 
 A tiny, secure, URL-friendly, unique string ID generator for JavaScript.
 
@@ -17,7 +26,7 @@ A tiny, secure, URL-friendly, unique string ID generator for JavaScript.
 - **Short IDs.** It uses a larger alphabet than UUID (`A-Za-z0-9_-`).
   So ID size was reduced from 36 to 21 symbols.
 - **Portable.** Nano ID was ported
-  to over [20 programming languages](./README.md#other-programming-languages).
+  to over [20 programming languages](#other-programming-languages).
 
 ```js
 import { nanoid } from 'nanoid'
@@ -104,7 +113,7 @@ _See a good article about random generators theory:
   the number of tries when brute-forcing. Nano ID uses a [better algorithm]
   and is tested for uniformity.
 
-  <img src="img/distribution.png" alt="Nano ID uniformity"
+  <img src="https://raw.githubusercontent.com/ai/nanoid/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2/img/distribution.png" alt="Nano ID uniformity"
      width="340" height="135">
 
 - **Well-documented:** all Nano ID hacks are documented. See comments
