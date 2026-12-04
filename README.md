@@ -1,8 +1,8 @@
 > [!IMPORTANT]
-> **This repository is a [*nanolized*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2)** (`ad8bc48d`).
+> **This repository is a [*nanolized*](https://nvlabs.github.io/nanolize/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2)** (`ad8bc48d`).
 > **−62.4% source tokens** (`4,678 → 1,760`; **−74.4%** in-scope incl. assets `6,906 → 1,769`) · **4 / 8 capabilities kept** (`scope=core`) · **6 / 6 frozen behavior checks pass** · **3 / 3 installation checks pass**
 >
-> 👉 **Read [`README_NANO.md`](README_NANO.md)** for full nanolization metrics, verification evidence, differences from upstream, and known gaps, or view the **[interactive verification demo](https://nanolize.github.io/nanolize-project-page/results/nanoid/)**.
+> 👉 **Read [`README_NANO.md`](README_NANO.md)** for full nanolization metrics, verification evidence, differences from upstream, and known gaps, or view the **[interactive verification demo](https://nvlabs.github.io/nanolize/results/nanoid/)**.
 > The original upstream README is preserved below.
 
 ---

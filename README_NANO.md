@@ -4,14 +4,14 @@
 
 # nanoid-nano
 
-[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/)
+[![nanolized by nanolize](https://img.shields.io/badge/nanolized_by-nanolize-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/)
 [![Upstream](https://img.shields.io/badge/upstream-ai%2Fnanoid%40ad8bc48d-050607?style=flat&labelColor=16181B)](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2)
 [![Source Tokens](https://img.shields.io/badge/source_tokens-%E2%88%9262.4%25-76B900?style=flat&labelColor=050607)](#2-size--scope-breakdown)
 [![Behavior Checks](https://img.shields.io/badge/behavior_checks-6%2F6_pass-76B900?style=flat&labelColor=050607)](#3-verification--benchmarks)
 [![License](https://img.shields.io/badge/license-MIT-4C7614?style=flat&labelColor=050607)](LICENSE)
-[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nanolize.github.io/nanolize-project-page/results/nanoid/)
+[![Verification Demo](https://img.shields.io/badge/demo-verification_report-76B900?style=flat&labelColor=050607)](https://nvlabs.github.io/nanolize/results/nanoid/)
 
-A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2) at commit `ad8bc48d` — **62.4% fewer source tokens** (`4,678 → 1,760`), keeping the **4 / 8 core capabilities** (`scope=core`) and passing all **6 / 6 frozen behavior checks** and **3 / 3 installation checks**.
+A [*nanolize*](https://nvlabs.github.io/nanolize/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2) at commit `ad8bc48d` — **62.4% fewer source tokens** (`4,678 → 1,760`), keeping the **4 / 8 core capabilities** (`scope=core`) and passing all **6 / 6 frozen behavior checks** and **3 / 3 installation checks**.
 
 > The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff 1a1529f0 478892a8` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
@@ -25,7 +25,7 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`a
 | **Base Commit** | [`ad8bc48da1da1e07398c8ad830c9020f6a8d10d2`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2) (`ad8bc48d`) |
 | **License** | MIT License ([`LICENSE`](LICENSE)) |
 | **Domain / Language** | Cryptographic unique string ID generator · JavaScript (with TypeScript `.d.ts`) |
-| **Scope** | `core` — **4 / 8** capabilities retained & verified (`4` dropped: `cdn-bundle`, `cli`, `dev-config`, `non-secure`) |
+| **Scope** | `Selected` (`scope=core`) — **4 / 8** capabilities retained & verified (`4` dropped: `cdn-bundle`, `cli`, `dev-config`, `non-secure`) |
 | **Source-Only Size** | `4,678 → 1,760` tokens (**−62.4%**, 37.62% retained) · `547 → 213` lines (**−61.1%**) · `11 → 4` source files |
 | **In-Scope Size (source & config)** | `6,906 → 1,769` tokens (**−74.4%**, 25.62% retained; note original includes `img/logo.svg`, `2,304` tokens) |
 | **Kept Verbatim** | `0` source files (`0` tokens carried) |
@@ -33,8 +33,9 @@ A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`a
 | **Installation Checks** | **3 / 3 passed** (Node import, browser export, size-limit) |
 | **Performance Criteria** | Not measured (`performance=off`) |
 | **Run Status** | `succeeded` (no gaps; see [Section 4](#4-verification-scope--known-gaps)) |
+| **Run Cost & Wall Time** | `$41.12` · `1h 9min` |
 | **Harness & Agent** | *nanolize* (`main@e79de5dd`, v0.8.0) · Claude Fable 5.2 (`effort=high`, `scope=core`, `unattended=on`, `pair=on`, `parallel=on`, `untested=rewrite`) · `2026-12-02` |
-| **Interactive Demo** | [nanolize.github.io/nanolize-project-page/results/nanoid/](https://nanolize.github.io/nanolize-project-page/results/nanoid/) |
+| **Interactive Demo** | [nvlabs.github.io/nanolize/results/nanoid/](https://nvlabs.github.io/nanolize/results/nanoid/) |
 
 ---
 
@@ -63,10 +64,11 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Frozen behavior checks** | **6 / 6 pass** | `64` test cases including Node, browser, coverage (100%), and `size-limit` checks |
 | **Installation checks** | **3 / 3 pass** | Package exports resolve and import cleanly in Node & browser conditions |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
+| **Run cost & wall time** | `$41.12` · `1h 9min` | End-to-end *nanolize* rewrite run |
 
 ### 3.2 Project-Page Demo Reference
 
-- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/nanoid/](https://nanolize.github.io/nanolize-project-page/results/nanoid/) evaluates equivalence (**6 / 6 byte-identical** outputs) and Node speed (`0.95×`–`1.03×`) on the code of this repository, the `2026-12-02` `scope=core` run (`6 / 6` checks, `−62.4%` source tokens; `non-secure/` is omitted), against base commit `ad8bc48d`.
+- The interactive project-page demo at [nvlabs.github.io/nanolize/results/nanoid/](https://nvlabs.github.io/nanolize/results/nanoid/) evaluates equivalence (**6 / 6 byte-identical** outputs) and Node speed (`0.95×`–`1.03×`) on the code of this repository, the `2026-12-02` `scope=core` run (`6 / 6` checks, `−62.4%` source tokens; `non-secure/` is omitted), against base commit `ad8bc48d`.
 
 ---
 
@@ -139,9 +141,9 @@ pnpm run test:size
 
 ## 7. About *nanolize*, License & Citation
 
-[*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
+[*nanolize*](https://nvlabs.github.io/nanolize/) rewrites a repository from scratch into a nano one — cutting code tokens while preserving selected behaviors under frozen verification.
 
-- **Project Page**: [nanolize.github.io/nanolize-project-page/](https://nanolize.github.io/nanolize-project-page/)
+- **Project Page**: [nvlabs.github.io/nanolize/](https://nvlabs.github.io/nanolize/)
 - **Documentation**: [ggeeyyi.github.io/nanolize-docs/](https://ggeeyyi.github.io/nanolize-docs/)
 - **Organization**: [github.com/nanolize](https://github.com/nanolize)
 
