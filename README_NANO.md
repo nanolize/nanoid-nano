@@ -13,7 +13,7 @@
 
 A [*nanolize*](https://nanolize.github.io/nanolize-project-page/) rewrite of [`ai/nanoid`](https://github.com/ai/nanoid/tree/ad8bc48da1da1e07398c8ad830c9020f6a8d10d2) at commit `ad8bc48d` — **62.4% fewer source tokens** (`4,678 → 1,760`), keeping the **4 / 8 core capabilities** (`scope=core`) and passing all **6 / 6 frozen behavior checks** and **3 / 3 installation checks**.
 
-> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff HEAD~1 HEAD`.
+> The original upstream README is preserved in [`README.md`](README.md). To inspect the exact rewrite diff against the upstream snapshot, run `git diff 1a1529f0 478892a8` (the upstream snapshot and the rewrite, the first two commits of this repository).
 
 ---
 
@@ -64,9 +64,9 @@ Measured across source and configuration files (excluding tests; tiktoken `cl100
 | **Installation checks** | **3 / 3 pass** | Package exports resolve and import cleanly in Node & browser conditions |
 | **Performance criteria** | Not measured | `performance=off` for the 2026-12-02 benchmark batch |
 
-### 3.2 Companion Demo Reference
+### 3.2 Project-Page Demo Reference
 
-- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/nanoid/](https://nanolize.github.io/nanolize-project-page/results/nanoid/) evaluates equivalence (**6 / 6 byte-identical** outputs) and Node speed (`0.94×`–`1.05×`) on the companion run from the same base commit `ad8bc48d`. This repository specifically archives the `2026-12-02` `scope=core` run (`6 / 6` checks, `−62.4%` source tokens), in which `non-secure/` is omitted.
+- The interactive project-page demo at [nanolize.github.io/nanolize-project-page/results/nanoid/](https://nanolize.github.io/nanolize-project-page/results/nanoid/) evaluates equivalence (**6 / 6 byte-identical** outputs) and Node speed (`0.95×`–`1.03×`) on the code of this repository, the `2026-12-02` `scope=core` run (`6 / 6` checks, `−62.4%` source tokens; `non-secure/` is omitted), against base commit `ad8bc48d`.
 
 ---
 
@@ -133,7 +133,7 @@ pnpm run test:size
 - **Core-only edition**: Dropped `bin/nanoid.js` (CLI), `nanoid.js` (checked-in minified CDN bundle), `non-secure/` (Math.random generator), and linter/formatter configs (`oxlint.config.ts`, `oxfmt.config.ts`, `.prettierrc.js`).
 - **Non-functional repo files trimmed**: `.github/`, `.devcontainer.json`, `CHANGELOG.md`, `SECURITY.md`, translated READMEs, and `img/` were removed during nanolization.
 - **Preserved documentation**: Upstream [`README.md`](README.md) is kept at the repository root with a top notice linking here (and links to translated READMEs and `img/distribution.png` redirected to commit `ad8bc48d`), and [`LICENSE`](LICENSE) is preserved verbatim.
-- **Inspecting exact changes**: Commit 1 (`HEAD~1`) is the unmodified upstream snapshot at `ad8bc48d`; Commit 2 (`HEAD`) applies the nanolized rewrite and documentation.
+- **Inspecting exact changes**: Commit 1 (`1a1529f0`) is the unmodified upstream snapshot at `ad8bc48d`; Commit 2 (`478892a8`) applies the nanolized rewrite and documentation. Later commits change this document only.
 
 ---
 
